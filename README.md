@@ -40,7 +40,6 @@
 | :--- | :--- | :--- |
 | [**MorphKit**](https://github.com/wbsian/MorphKit) | Android · Zygisk · Rust · TypeScript | **进程级设备身份与系统属性伪装**。统一调度 JNI Build 覆写、进程私有 COW 属性引擎（零常驻）与动态 DPI，内置 Material 3 原生 WebUI，支持模板库检索导入与一键清理应用本地数据。 |
 | [**MorphKit-iOS**](https://github.com/wbsian/MorphKit-iOS) | iOS 15–16 Rootless · ObjC · Theos | **单应用全链路设备身份伪装**。覆盖 UIDevice / NSProcessInfo / uname / sysctl / MGCopyAnswer_internal，内置 ARM64 短函数与 @available 防闪退保护、SHA-256 确定性 IDFV/IDFA 与原生 4-Tab 设置页。 |
-| [**-app-**](https://github.com/wbsian/-app-) | Mobile Reverse | **移动端逆向实战沉淀**。持续整理的 App 逆向分析案例、协议排查思路与技术笔记。 |
 
 </div>
 
