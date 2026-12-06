@@ -1,7 +1,7 @@
 <!-- Header Typing SVG -->
 <div align="center">
   <a href="https://github.com/wbsian">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=600&size=26&duration=3200&pause=1200&color=2B5EA7&center=true&vCenter=true&width=680&lines=Hi%2C+I'm+sian+%F0%9F%91%8B;Android+%26+iOS+%E7%B3%BB%E7%BB%9F%E7%BA%A7%E6%8F%92%E4%BB%B6+%C2%B7+%E7%A7%BB%E5%8A%A8%E5%AE%89%E5%85%A8%E4%B8%8E%E9%80%86%E5%90%91;%E5%B7%A5%E5%85%B7%E6%98%AF%E6%80%9D%E7%BB%B4%E7%9A%84%E5%BB%B6%E4%BC%B8+%C2%B7+MorphKit" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=600&size=26&duration=3200&pause=1200&color=2B5EA7&center=true&vCenter=true&width=680&lines=MorphKit+%C2%B7+sian;Android+%2F+iOS+%E7%B3%BB%E7%BB%9F%E7%BA%A7%E6%8F%92%E4%BB%B6+%C2%B7+%E7%A7%BB%E5%8A%A8%E5%AE%89%E5%85%A8%E4%B8%8E%E9%80%86%E5%90%91;%E5%B7%A5%E5%85%B7%E6%98%AF%E6%80%9D%E7%BB%B4%E7%9A%84%E5%BB%B6%E4%BC%B8" alt="Typing SVG" />
   </a>
 </div>
 
@@ -61,5 +61,5 @@
 <br>
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1d3c68,50:2b5ea7,100:5b9bd5&height=180&section=footer&text=MorphKit%20%C2%B7%20sian&fontSize=56&fontColor=ffffff&fontAlign=50&fontAlignY=70&desc=Android%20%26%20iOS%20System%20Tweaks%20%26%20Reverse%20Engineering&descSize=18&descAlign=50&descAlignY=42&animation=twinkling" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1d3c68,50:2b5ea7,100:5b9bd5&height=180&section=footer&text=MorphKit%20%C2%B7%20sian&fontSize=56&fontColor=ffffff&fontAlign=50&fontAlignY=70&desc=Android%20%2F%20iOS%20System%20Tweaks%20%C2%B7%20Reverse%20Engineering&descSize=18&descAlign=50&descAlignY=42&animation=twinkling" />
 </p>
