@@ -7,7 +7,7 @@
 
 <div align="center">
   <a href="https://github.com/wbsian"><img src="https://img.shields.io/badge/GitHub-wbsian-181717?style=flat-square&logo=github" /></a>&emsp;
-  <a href="https://github.com/wbsian/MorphKit/releases/latest"><img src="https://img.shields.io/github/v/release/wbsian/MorphKit?style=flat-square&logo=android&label=MorphKit&color=3DDC84" /></a>&emsp;
+  <img src="https://img.shields.io/badge/MorphKit-Private-3DDC84?style=flat-square&logo=android&logoColor=white" />&emsp;
   <img src="https://img.shields.io/badge/MorphKit--iOS-Closed%20Source-2b5ea7?style=flat-square&logo=apple" />&emsp;
   <img src="https://komarev.com/ghpvc/?username=wbsian&label=Views&color=2b5ea7&style=flat-square" alt="访问量统计" />
 </div>
@@ -38,7 +38,7 @@
 
 | 项目 | 平台 / 技术栈 | 核心价值 |
 | :--- | :--- | :--- |
-| [**MorphKit**](https://github.com/wbsian/MorphKit) | Android · Zygisk · Rust · TypeScript | **进程级设备身份与系统属性伪装**。统一调度 JNI Build 覆写、进程私有 COW 属性引擎（零常驻）与动态 DPI，内置 Material 3 原生 WebUI，支持模板库检索导入与一键清理应用本地数据。 |
+| **MorphKit** `私有自用` | Android 10–17 · Zygisk · Rust · Vue 3 / TS | **进程级设备身份与系统属性伪装**。统一调度 JNI Build 覆写、进程私有 COW 属性引擎（零驻留）、Bootloader / 序列号与按应用 SSAID 重置，支持前台动态 DPI / 分辨率 / 设备名同步，内置 Material 3 WebUI 与 958 款离线机型库。 |
 | **MorphKit-iOS** `闭源` | iOS 15–16 Rootless · ObjC · Theos | **单应用全链路设备身份伪装**。覆盖 UIDevice / NSProcessInfo / uname / sysctl / MGCopyAnswer_internal，内置 ARM64 短函数与 @available 防闪退保护、SHA-256 确定性 IDFV/IDFA 与原生 4-Tab 设置页。 |
 
 </div>
